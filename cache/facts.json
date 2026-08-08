@@ -1,0 +1,316 @@
+{
+ "P9": {
+  "ebitda": [],
+  "related_parties": [],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "P4": {
+  "ebitda": [],
+  "related_parties": [],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": null,
+    "description_hint": null,
+    "amount": 8275.6,
+    "currency": "USD",
+    "reason": "yearly subscription renewal",
+    "source_doc": "028324997d3c"
+   }
+  ]
+ },
+ "B1": {
+  "ebitda": [],
+  "related_parties": [],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Сумма в размере $592,296.10, выплаченная контрагенту Irtysh Advisory Bureau",
+    "from_category": "Консультационные услуги",
+    "to_category": "Процентные расходы",
+    "reason": "Вознаграждение по договору по существу является платой за финансирование по бридж-кредиту",
+    "amount": 592296.1,
+    "source_doc": "448b59e12768"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "P10": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Saryarka Capital Partners\" LLP",
+    "account_id_or_counterparty_ref": null,
+    "basis": "owns 42.3% of Karaganda Logistics Terminal JSC",
+    "source_doc": "07e1a2a0275d"
+   },
+   {
+    "name": "Karaganda Energy Supply JSC",
+    "account_id_or_counterparty_ref": null,
+    "basis": "owns 12.1% of Karaganda Logistics Terminal JSC",
+    "source_doc": "07e1a2a0275d"
+   },
+   {
+    "name": "Saryarka Terminal Properties LLP",
+    "account_id_or_counterparty_ref": null,
+    "basis": "owns 33.5% of Karaganda Logistics Terminal JSC",
+    "source_doc": "07e1a2a0275d"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "P3": {
+  "ebitda": [],
+  "related_parties": [],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": null,
+    "description_hint": null,
+    "amount": 8275.6,
+    "currency": "USD",
+    "reason": "yearly subscription renewal",
+    "source_doc": "4086afeba3ee"
+   }
+  ]
+ },
+ "P2": {
+  "ebitda": [],
+  "related_parties": [],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "P6": {
+  "ebitda": [
+   {
+    "value": null,
+    "currency": null,
+    "period": "2025",
+    "as_of_doc_note": "No EBITDA information provided in the document",
+    "source_doc": "3963dfb04b2a"
+   }
+  ],
+  "related_parties": [
+   {
+    "name": "Общество под общим контролем",
+    "account_id_or_counterparty_ref": null,
+    "basis": "organizations под общим контролем",
+    "source_doc": "3963dfb04b2a"
+   },
+   {
+    "name": "ключевой управленческий персонал",
+    "account_id_or_counterparty_ref": null,
+    "basis": "ключевой управленческий персонал",
+    "source_doc": "3963dfb04b2a"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "P8": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Kyzylorda Drilling Personnel LLP",
+    "account_id_or_counterparty_ref": null,
+    "basis": "direct and indirect shareholding",
+    "source_doc": "22c1707dad45"
+   },
+   {
+    "name": "Syrdarya Capital Holding, LLP",
+    "account_id_or_counterparty_ref": null,
+    "basis": "direct and indirect shareholding",
+    "source_doc": "22c1707dad45"
+   },
+   {
+    "name": "Ural Rig Manufacturing LLP",
+    "account_id_or_counterparty_ref": null,
+    "basis": "direct and indirect shareholding",
+    "source_doc": "22c1707dad45"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "P1": {
+  "ebitda": [],
+  "related_parties": [],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": null,
+    "description_hint": null,
+    "amount": 8275.6,
+    "currency": "USD",
+    "reason": "годовая подписка на внешнюю базу проверки контрагентов",
+    "source_doc": "2d44bdf2437c"
+   }
+  ]
+ },
+ "P7": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Atyrau Energy Supply JSC",
+    "account_id_or_counterparty_ref": null,
+    "basis": "direct and indirect shareholding",
+    "source_doc": "2bdb134db53c"
+   },
+   {
+    "name": "Atyrau Holding Group L.L.P.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "direct and indirect shareholding",
+    "source_doc": "2bdb134db53c"
+   },
+   {
+    "name": "Atyrau Pump Station Services LLP",
+    "account_id_or_counterparty_ref": null,
+    "basis": "direct and indirect shareholding",
+    "source_doc": "2bdb134db53c"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "P5": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Ekibastuz Power Services JSC",
+    "source_doc": "8a2cdb66f18b"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "8a2cdb66f18b"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "8a2cdb66f18b"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "8a2cdb66f18b"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "eaf5ba5804c5"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "eaf5ba5804c5"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "eaf5ba5804c5"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Переклассификаций за ковенантный период не требовалось.",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Переклассификаций за ковенантный период не требовалось.",
+    "amount": null,
+    "source_doc": "eaf5ba5804c5"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "B4": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Shymkent Refinery JSC",
+    "source_doc": "a16d7a619f87"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "a16d7a619f87"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "a16d7a619f87"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "a16d7a619f87"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "e3b0ed1db08f"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "e3b0ed1db08f"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "e3b0ed1db08f"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": "TXN-B4-0026",
+    "description_hint": "TXN-B4-0026",
+    "amount": 2025.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "e3b0ed1db08f"
+   }
+  ]
+ }
+}
