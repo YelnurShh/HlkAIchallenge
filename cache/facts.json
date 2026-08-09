@@ -1,242 +1,407 @@
 {
- "P9": {
-  "ebitda": [],
-  "related_parties": [],
-  "reclassifications": [],
-  "fx_rates": [],
-  "waivers_or_consents": [],
-  "amount_corrections": []
- },
- "P4": {
-  "ebitda": [],
-  "related_parties": [],
-  "reclassifications": [],
-  "fx_rates": [],
-  "waivers_or_consents": [],
-  "amount_corrections": [
-   {
-    "txn_id": null,
-    "description_hint": null,
-    "amount": 8275.6,
-    "currency": "USD",
-    "reason": "yearly subscription renewal",
-    "source_doc": "028324997d3c"
-   }
-  ]
- },
- "B1": {
-  "ebitda": [],
-  "related_parties": [],
-  "reclassifications": [
-   {
-    "txn_id_or_description": "Сумма в размере $592,296.10, выплаченная контрагенту Irtysh Advisory Bureau",
-    "from_category": "Консультационные услуги",
-    "to_category": "Процентные расходы",
-    "reason": "Вознаграждение по договору по существу является платой за финансирование по бридж-кредиту",
-    "amount": 592296.1,
-    "source_doc": "448b59e12768"
-   }
-  ],
-  "fx_rates": [],
-  "waivers_or_consents": [],
-  "amount_corrections": []
- },
- "P10": {
-  "ebitda": [],
-  "related_parties": [
-   {
-    "name": "Saryarka Capital Partners\" LLP",
-    "account_id_or_counterparty_ref": null,
-    "basis": "owns 42.3% of Karaganda Logistics Terminal JSC",
-    "source_doc": "07e1a2a0275d"
-   },
-   {
-    "name": "Karaganda Energy Supply JSC",
-    "account_id_or_counterparty_ref": null,
-    "basis": "owns 12.1% of Karaganda Logistics Terminal JSC",
-    "source_doc": "07e1a2a0275d"
-   },
-   {
-    "name": "Saryarka Terminal Properties LLP",
-    "account_id_or_counterparty_ref": null,
-    "basis": "owns 33.5% of Karaganda Logistics Terminal JSC",
-    "source_doc": "07e1a2a0275d"
-   }
-  ],
-  "reclassifications": [],
-  "fx_rates": [],
-  "waivers_or_consents": [],
-  "amount_corrections": []
- },
- "P3": {
-  "ebitda": [],
-  "related_parties": [],
-  "reclassifications": [],
-  "fx_rates": [],
-  "waivers_or_consents": [],
-  "amount_corrections": [
-   {
-    "txn_id": null,
-    "description_hint": null,
-    "amount": 8275.6,
-    "currency": "USD",
-    "reason": "yearly subscription renewal",
-    "source_doc": "4086afeba3ee"
-   }
-  ]
- },
- "P2": {
-  "ebitda": [],
-  "related_parties": [],
-  "reclassifications": [],
-  "fx_rates": [],
-  "waivers_or_consents": [],
-  "amount_corrections": []
- },
- "P6": {
+ "J3": {
   "ebitda": [
    {
-    "value": null,
-    "currency": null,
-    "period": "2025",
-    "as_of_doc_note": "No EBITDA information provided in the document",
-    "source_doc": "3963dfb04b2a"
-   }
-  ],
-  "related_parties": [
-   {
-    "name": "Общество под общим контролем",
-    "account_id_or_counterparty_ref": null,
-    "basis": "organizations под общим контролем",
-    "source_doc": "3963dfb04b2a"
-   },
-   {
-    "name": "ключевой управленческий персонал",
-    "account_id_or_counterparty_ref": null,
-    "basis": "ключевой управленческий персонал",
-    "source_doc": "3963dfb04b2a"
-   }
-  ],
-  "reclassifications": [],
-  "fx_rates": [],
-  "waivers_or_consents": [],
-  "amount_corrections": []
- },
- "P8": {
-  "ebitda": [],
-  "related_parties": [
-   {
-    "name": "Kyzylorda Drilling Personnel LLP",
-    "account_id_or_counterparty_ref": null,
-    "basis": "direct and indirect shareholding",
-    "source_doc": "22c1707dad45"
-   },
-   {
-    "name": "Syrdarya Capital Holding, LLP",
-    "account_id_or_counterparty_ref": null,
-    "basis": "direct and indirect shareholding",
-    "source_doc": "22c1707dad45"
-   },
-   {
-    "name": "Ural Rig Manufacturing LLP",
-    "account_id_or_counterparty_ref": null,
-    "basis": "direct and indirect shareholding",
-    "source_doc": "22c1707dad45"
-   }
-  ],
-  "reclassifications": [],
-  "fx_rates": [],
-  "waivers_or_consents": [],
-  "amount_corrections": []
- },
- "P1": {
-  "ebitda": [],
-  "related_parties": [],
-  "reclassifications": [],
-  "fx_rates": [],
-  "waivers_or_consents": [],
-  "amount_corrections": [
-   {
-    "txn_id": null,
-    "description_hint": null,
-    "amount": 8275.6,
+    "value": 4.2,
     "currency": "USD",
-    "reason": "годовая подписка на внешнюю базу проверки контрагентов",
-    "source_doc": "2d44bdf2437c"
-   }
-  ]
- },
- "P7": {
-  "ebitda": [],
-  "related_parties": [
-   {
-    "name": "Atyrau Energy Supply JSC",
-    "account_id_or_counterparty_ref": null,
-    "basis": "direct and indirect shareholding",
-    "source_doc": "2bdb134db53c"
-   },
-   {
-    "name": "Atyrau Holding Group L.L.P.",
-    "account_id_or_counterparty_ref": null,
-    "basis": "direct and indirect shareholding",
-    "source_doc": "2bdb134db53c"
-   },
-   {
-    "name": "Atyrau Pump Station Services LLP",
-    "account_id_or_counterparty_ref": null,
-    "basis": "direct and indirect shareholding",
-    "source_doc": "2bdb134db53c"
+    "period": null,
+    "as_of_doc_note": "EBITDA для целей ковенантов. / (4.2) Операция TXN-KC-OPX-10 ($8,942,187.33) является разовой статьёй, прибавляемой к",
+    "source_doc": "574d17b3a40b"
    }
   ],
-  "reclassifications": [],
-  "fx_rates": [],
-  "waivers_or_consents": [],
-  "amount_corrections": []
- },
- "P5": {
-  "ebitda": [],
   "related_parties": [
-   {
-    "name": "Проверка связанных сторон",
-    "account_id_or_counterparty_ref": null,
-    "basis": "Проверка связанных сторон · Ekibastuz Power Services JSC",
-    "source_doc": "8a2cdb66f18b"
-   },
-   {
-    "name": "Договора.",
-    "account_id_or_counterparty_ref": null,
-    "basis": "связанными сторонами для целей Договора.",
-    "source_doc": "8a2cdb66f18b"
-   },
-   {
-    "name": "Совпадений",
-    "account_id_or_counterparty_ref": null,
-    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
-    "source_doc": "8a2cdb66f18b"
-   },
-   {
-    "name": "Использование счетов для операций",
-    "account_id_or_counterparty_ref": null,
-    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
-    "source_doc": "8a2cdb66f18b"
-   },
    {
     "name": "Примечание 6",
     "account_id_or_counterparty_ref": null,
     "basis": "Примечание 6 — Операции со связанными сторонами",
-    "source_doc": "eaf5ba5804c5"
+    "source_doc": "58e2e1277a4d"
    },
    {
     "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
     "account_id_or_counterparty_ref": null,
     "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
-    "source_doc": "eaf5ba5804c5"
+    "source_doc": "58e2e1277a4d"
    },
    {
     "name": "Такие операции совершаются на условиях",
     "account_id_or_counterparty_ref": null,
     "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
-    "source_doc": "eaf5ba5804c5"
+    "source_doc": "58e2e1277a4d"
+   },
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Shymkent Textile Combine JSC",
+    "source_doc": "e3c33c7e933b"
+   },
+   {
+    "name": "Связанные стороны среди контрагентов не выявлены.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Связанные стороны среди контрагентов не выявлены.",
+    "source_doc": "e3c33c7e933b"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "e3c33c7e933b"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "e3c33c7e933b"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Примечание 9 — Переклассификации для целей соблюдения ковенантов",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Примечание 9 — Переклассификации для целей соблюдения ковенантов",
+    "amount": null,
+    "source_doc": "58e2e1277a4d"
+   },
+   {
+    "txn_id_or_description": "($202,521.95), рассматривалась на предмет возможной переклассификации как Операционные",
+    "from_category": null,
+    "to_category": null,
+    "reason": "($202,521.95), рассматривалась на предмет возможной переклассификации как Операционные",
+    "amount": 202521.95,
+    "source_doc": "58e2e1277a4d"
+   },
+   {
+    "txn_id_or_description": "первоначально учтённая как Маркетинговые расходы, переклассифицирована для целей",
+    "from_category": null,
+    "to_category": null,
+    "reason": "первоначально учтённая как Маркетинговые расходы, переклассифицирована для целей",
+    "amount": null,
+    "source_doc": "faba2bf4d7e9"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": "TXN-J3-00",
+    "description_hint": "TXN-J3-00",
+    "amount": 42.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "58e2e1277a4d"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "(4.1) Сумма в размере $217,695.10, выплаченная контрагенту Kazyna Brand Studio LLP,",
+    "amount": 4.1,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "faba2bf4d7e9"
+   },
+   {
+    "txn_id": "TXN-KC-OPX-12",
+    "description_hint": "TXN-KC-OPX-12",
+    "amount": 24324463.35,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "574d17b3a40b"
+   },
+   {
+    "txn_id": "TXN-KC-OPX-10",
+    "description_hint": "TXN-KC-OPX-10",
+    "amount": 8942187.33,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "574d17b3a40b"
+   }
+  ]
+ },
+ "X2": {
+  "ebitda": [
+   {
+    "value": 1043772.64,
+    "currency": "USD",
+    "period": null,
+    "as_of_doc_note": "Примечание 7 — Корректировки EBITDA / Восстановительный ремонт кровли склада «Kaspi Industrial Repairs LLP» $1,043,772.64",
+    "source_doc": "b96708b1cddc"
+   }
+  ],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Aktobe Polymer Industries JSC",
+    "source_doc": "4089d131d391"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "признаются связанными сторонами для целей Договора.",
+    "source_doc": "4089d131d391"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "4089d131d391"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "4089d131d391"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "b96708b1cddc"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "b96708b1cddc"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "b96708b1cddc"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "H5": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Semey Confectionery JSC",
+    "source_doc": "39ef88910f55"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "39ef88910f55"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "39ef88910f55"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "39ef88910f55"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "5f2c1d257654"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "5f2c1d257654"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "5f2c1d257654"
+   },
+   {
+    "name": "Знай своего",
+    "account_id_or_counterparty_ref": null,
+    "basis": "операциям со связанными сторонами, определяемыми в соответствии с досье «Знай своего",
+    "source_doc": "5f2c1d257654"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Примечание 7 — Переклассификации для целей соблюдения ковенантов",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Примечание 7 — Переклассификации для целей соблюдения ковенантов",
+    "amount": null,
+    "source_doc": "5f2c1d257654"
+   },
+   {
+    "txn_id_or_description": "($168,215.55), рассматривалась на предмет возможной переклассификации как Операционные",
+    "from_category": null,
+    "to_category": null,
+    "reason": "($168,215.55), рассматривалась на предмет возможной переклассификации как Операционные",
+    "amount": 168215.55,
+    "source_doc": "5f2c1d257654"
+   },
+   {
+    "txn_id_or_description": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "from_category": null,
+    "to_category": null,
+    "reason": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "amount": null,
+    "source_doc": "ea80a1ba2b3d"
+   },
+   {
+    "txn_id_or_description": "($258,905.33), переклассифицирована для целей соблюдения ковенантов как Маркетинговые",
+    "from_category": null,
+    "to_category": null,
+    "reason": "($258,905.33), переклассифицирована для целей соблюдения ковенантов как Маркетинговые",
+    "amount": 258905.33,
+    "source_doc": "ea80a1ba2b3d"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": "TXN-H5-0024",
+    "description_hint": "TXN-H5-0024",
+    "amount": 2025.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "5f2c1d257654"
+   },
+   {
+    "txn_id": "TXN-H5-00",
+    "description_hint": "TXN-H5-00",
+    "amount": 50.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "5f2c1d257654"
+   },
+   {
+    "txn_id": "TXN-H5-00",
+    "description_hint": "TXN-H5-00",
+    "amount": 24.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "ea80a1ba2b3d"
+   }
+  ]
+ },
+ "H2": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Kostanay Agro Holding JSC",
+    "source_doc": "463334f6c266"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "463334f6c266"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "463334f6c266"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "463334f6c266"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "5f934ef0faa6"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "5f934ef0faa6"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "5f934ef0faa6"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": "TXN-H2-0014",
+    "description_hint": "TXN-H2-0014",
+    "amount": 2025.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "5f934ef0faa6"
+   },
+   {
+    "txn_id": "TXN-H2-0014",
+    "description_hint": "TXN-H2-0014",
+    "amount": 2025.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "f5330f6b1fbd"
+   }
+  ]
+ },
+ "F3": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Turkestan Grain Holding JSC",
+    "source_doc": "04eee2e9ba8c"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "признаются связанными сторонами для целей Договора.",
+    "source_doc": "04eee2e9ba8c"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "04eee2e9ba8c"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "04eee2e9ba8c"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "666cf022484d"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "666cf022484d"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "666cf022484d"
    }
   ],
   "reclassifications": [
@@ -246,57 +411,57 @@
     "to_category": null,
     "reason": "Переклассификаций за ковенантный период не требовалось.",
     "amount": null,
-    "source_doc": "eaf5ba5804c5"
+    "source_doc": "666cf022484d"
    }
   ],
   "fx_rates": [],
   "waivers_or_consents": [],
   "amount_corrections": []
  },
- "B4": {
+ "J1": {
   "ebitda": [],
   "related_parties": [
-   {
-    "name": "Проверка связанных сторон",
-    "account_id_or_counterparty_ref": null,
-    "basis": "Проверка связанных сторон · Shymkent Refinery JSC",
-    "source_doc": "a16d7a619f87"
-   },
-   {
-    "name": "Договора.",
-    "account_id_or_counterparty_ref": null,
-    "basis": "связанными сторонами для целей Договора.",
-    "source_doc": "a16d7a619f87"
-   },
-   {
-    "name": "Совпадений",
-    "account_id_or_counterparty_ref": null,
-    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
-    "source_doc": "a16d7a619f87"
-   },
-   {
-    "name": "Использование счетов для операций",
-    "account_id_or_counterparty_ref": null,
-    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
-    "source_doc": "a16d7a619f87"
-   },
    {
     "name": "Примечание 6",
     "account_id_or_counterparty_ref": null,
     "basis": "Примечание 6 — Операции со связанными сторонами",
-    "source_doc": "e3b0ed1db08f"
+    "source_doc": "7bb526721ea2"
    },
    {
     "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
     "account_id_or_counterparty_ref": null,
     "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
-    "source_doc": "e3b0ed1db08f"
+    "source_doc": "7bb526721ea2"
    },
    {
     "name": "Такие операции совершаются на условиях",
     "account_id_or_counterparty_ref": null,
     "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
-    "source_doc": "e3b0ed1db08f"
+    "source_doc": "7bb526721ea2"
+   },
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Almaty Cold Chain Logistics JSC",
+    "source_doc": "c5e12f0a30be"
+   },
+   {
+    "name": "Связанные стороны среди контрагентов не выявлены.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Связанные стороны среди контрагентов не выявлены.",
+    "source_doc": "c5e12f0a30be"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "c5e12f0a30be"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "c5e12f0a30be"
    }
   ],
   "reclassifications": [],
@@ -304,12 +469,1499 @@
   "waivers_or_consents": [],
   "amount_corrections": [
    {
-    "txn_id": "TXN-B4-0026",
-    "description_hint": "TXN-B4-0026",
+    "txn_id": "TXN-J1-0080",
+    "description_hint": "TXN-J1-0080",
     "amount": 2025.0,
     "currency": "USD",
     "reason": "amount correction from supporting document",
-    "source_doc": "e3b0ed1db08f"
+    "source_doc": "7bb526721ea2"
+   },
+   {
+    "txn_id": "TXN-J1-0080",
+    "description_hint": "TXN-J1-0080",
+    "amount": 2025.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "4c169803be12"
+   }
+  ]
+ },
+ "H1": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "cc86ae6b4143"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "cc86ae6b4143"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "cc86ae6b4143"
+   },
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Astana City Water Utilities JSC",
+    "source_doc": "f941d9c49f0f"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "f941d9c49f0f"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "f941d9c49f0f"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "f941d9c49f0f"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Переклассификаций за ковенантный период не требовалось.",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Переклассификаций за ковенантный период не требовалось.",
+    "amount": null,
+    "source_doc": "cc86ae6b4143"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "B3": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Atyrau Petrochemicals JSC",
+    "source_doc": "621cd26bfc92"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "621cd26bfc92"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "621cd26bfc92"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "9dd5befa1b25"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "9dd5befa1b25"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "9dd5befa1b25"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "from_category": null,
+    "to_category": null,
+    "reason": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "amount": null,
+    "source_doc": "8ac805999373"
+   },
+   {
+    "txn_id_or_description": "Примечание 9 — Переклассификации для целей соблюдения ковенантов",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Примечание 9 — Переклассификации для целей соблюдения ковенантов",
+    "amount": null,
+    "source_doc": "9dd5befa1b25"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": null,
+    "description_hint": "(4.1) Сумма в размере $307,147.93, выплаченная контрагенту Caspian Trade Partners LLP,",
+    "amount": 4.1,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "8ac805999373"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "(9.1) Сумма в размере $307,147.93, выплаченная контрагенту Caspian Trade Partners LLP, была",
+    "amount": 9.1,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "9dd5befa1b25"
+   }
+  ]
+ },
+ "J2": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "9613f6490490"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "9613f6490490"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "9613f6490490"
+   },
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Pavlodar Petrochemical Terminal JSC",
+    "source_doc": "dddab18ec9a9"
+   },
+   {
+    "name": "Связанные стороны среди контрагентов не выявлены.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Связанные стороны среди контрагентов не выявлены.",
+    "source_doc": "dddab18ec9a9"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "dddab18ec9a9"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "dddab18ec9a9"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "from_category": null,
+    "to_category": null,
+    "reason": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "amount": null,
+    "source_doc": "21a85b4e039c"
+   },
+   {
+    "txn_id_or_description": "Примечание 9 — Переклассификации для целей соблюдения ковенантов",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Примечание 9 — Переклассификации для целей соблюдения ковенантов",
+    "amount": null,
+    "source_doc": "9613f6490490"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": null,
+    "description_hint": "(4.1) Сумма в размере $664,501.33, выплаченная контрагенту Irtysh Engineering Advisers LLP,",
+    "amount": 4.1,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "21a85b4e039c"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "(9.1) Сумма в размере $664,501.33, выплаченная контрагенту Irtysh Engineering Advisers LLP,",
+    "amount": 9.1,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "9613f6490490"
+   }
+  ]
+ },
+ "X1": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Turgai Grain Terminals JSC",
+    "source_doc": "5693ed226545"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "5693ed226545"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "5693ed226545"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "5693ed226545"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "from_category": null,
+    "to_category": null,
+    "reason": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "amount": null,
+    "source_doc": "1ca16bd42187"
+   },
+   {
+    "txn_id_or_description": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "from_category": null,
+    "to_category": null,
+    "reason": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "amount": null,
+    "source_doc": "1ca16bd42187"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": "TXN-X1-0090",
+    "description_hint": "TXN-X1-0090",
+    "amount": 2025.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "1ca16bd42187"
+   }
+  ]
+ },
+ "S3": {
+  "ebitda": [
+   {
+    "value": 9.1,
+    "currency": "USD",
+    "period": null,
+    "as_of_doc_note": "Примечание 9 — Корректировки EBITDA / (9.1) Операция",
+    "source_doc": "a5a6d53d8f3a"
+   }
+  ],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Qostanay Grain Terminal JSC",
+    "source_doc": "75fa6d77cdfa"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "75fa6d77cdfa"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "75fa6d77cdfa"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "75fa6d77cdfa"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "a5a6d53d8f3a"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "a5a6d53d8f3a"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "a5a6d53d8f3a"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Примечание 8 — Переклассификации для целей соблюдения ковенантов",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Примечание 8 — Переклассификации для целей соблюдения ковенантов",
+    "amount": null,
+    "source_doc": "a5a6d53d8f3a"
+   },
+   {
+    "txn_id_or_description": "($512,537.05), рассматривалась на предмет возможной переклассификации как Капитальные",
+    "from_category": null,
+    "to_category": null,
+    "reason": "($512,537.05), рассматривалась на предмет возможной переклассификации как Капитальные",
+    "amount": 512537.05,
+    "source_doc": "a5a6d53d8f3a"
+   },
+   {
+    "txn_id_or_description": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "from_category": null,
+    "to_category": null,
+    "reason": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "amount": null,
+    "source_doc": "eb15bb0eabef"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": "TXN-S3-00",
+    "description_hint": "TXN-S3-00",
+    "amount": 10.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "a5a6d53d8f3a"
+   },
+   {
+    "txn_id": "TXN-S3-0004",
+    "description_hint": "TXN-S3-0004",
+    "amount": 1018162.53,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "a5a6d53d8f3a"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "(4.1) Сумма в размере $391,258.30, выплаченная контрагенту Temir Engineering Group,",
+    "amount": 4.1,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "eb15bb0eabef"
+   }
+  ]
+ },
+ "X3": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "3f45b63699b8"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "3f45b63699b8"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "3f45b63699b8"
+   },
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Ekibastuz Power Assets JSC",
+    "source_doc": "63ca5dd52c6e"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "63ca5dd52c6e"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "63ca5dd52c6e"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "63ca5dd52c6e"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Переклассификаций за ковенантный период не требовалось.",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Переклассификаций за ковенантный период не требовалось.",
+    "amount": null,
+    "source_doc": "3f45b63699b8"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "J6": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Zhaik Pipeline Services JSC",
+    "source_doc": "a560fc9ca166"
+   },
+   {
+    "name": "Связанные стороны среди контрагентов не выявлены.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Связанные стороны среди контрагентов не выявлены.",
+    "source_doc": "a560fc9ca166"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "a560fc9ca166"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "a560fc9ca166"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "de028cc6f42b"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "de028cc6f42b"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "de028cc6f42b"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Переклассификаций за ковенантный период не требовалось.",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Переклассификаций за ковенантный период не требовалось.",
+    "amount": null,
+    "source_doc": "de028cc6f42b"
+   }
+  ],
+  "fx_rates": [
+   {
+    "currency": "EUR",
+    "rate_to_usd": 1.0,
+    "as_of_date": null,
+    "source_doc": "432874c7c8c7"
+   }
+  ],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "B5": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Qyzylorda Grain Logistics JSC",
+    "source_doc": "02857eb9f9d9"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "признаются связанными сторонами для целей Договора.",
+    "source_doc": "02857eb9f9d9"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "02857eb9f9d9"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "02857eb9f9d9"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "142c5c36d5c9"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "142c5c36d5c9"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "142c5c36d5c9"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Переклассификаций за ковенантный период не требовалось.",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Переклассификаций за ковенантный период не требовалось.",
+    "amount": null,
+    "source_doc": "142c5c36d5c9"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "G1": {
+  "ebitda": [
+   {
+    "value": 690314.22,
+    "currency": "USD",
+    "period": null,
+    "as_of_doc_note": "Примечание 8 — Корректировки EBITDA / Реструктуризация и вывод из эксплуатации «Meridian Restructuring Advisers» $690,314.22",
+    "source_doc": "2a55d8058273"
+   }
+  ],
+  "related_parties": [
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "2a55d8058273"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "2a55d8058273"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "2a55d8058273"
+   },
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Kokshetau Machinery JSC",
+    "source_doc": "dc7b74399f6b"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "dc7b74399f6b"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "dc7b74399f6b"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "dc7b74399f6b"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "H3": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "6649038af4b8"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "6649038af4b8"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "6649038af4b8"
+   },
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Aktobe Rail Logistics JSC",
+    "source_doc": "d1fd122f36f5"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "d1fd122f36f5"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "d1fd122f36f5"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "d1fd122f36f5"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Примечание 7 — Переклассификации для целей соблюдения ковенантов",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Примечание 7 — Переклассификации для целей соблюдения ковенантов",
+    "amount": null,
+    "source_doc": "6649038af4b8"
+   },
+   {
+    "txn_id_or_description": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "from_category": null,
+    "to_category": null,
+    "reason": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "amount": null,
+    "source_doc": "da282017c8dd"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": null,
+    "description_hint": "(7.1) Сумма в размере $349,880.63, выплаченная контрагенту Aktobe Bridge Finance Advisers,",
+    "amount": 7.1,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "6649038af4b8"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "(4.1) Сумма в размере $349,880.63, выплаченная контрагенту Aktobe Bridge Finance Advisers,",
+    "amount": 4.1,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "da282017c8dd"
+   }
+  ]
+ },
+ "H4": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "499725996d51"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "499725996d51"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "499725996d51"
+   },
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Taldykorgan Power JSC",
+    "source_doc": "fa0f7f76f31b"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "признаются связанными сторонами для целей Договора.",
+    "source_doc": "fa0f7f76f31b"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "fa0f7f76f31b"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "fa0f7f76f31b"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": "TXN-H4-00",
+    "description_hint": "TXN-H4-00",
+    "amount": 21.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "decd34016c6c"
+   }
+  ]
+ },
+ "S2": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Aktobe Cement JSC",
+    "source_doc": "5788e8207823"
+   },
+   {
+    "name": "Связанные стороны среди контрагентов не выявлены.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Связанные стороны среди контрагентов не выявлены.",
+    "source_doc": "5788e8207823"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "5788e8207823"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "5788e8207823"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [
+   {
+    "currency": "EUR",
+    "rate_to_usd": 1.0,
+    "as_of_date": null,
+    "source_doc": "e11e5935eda1"
+   }
+  ],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": "TXN-S2-0010",
+    "description_hint": "TXN-S2-0010",
+    "amount": 2026.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "6857725f0496"
+   }
+  ]
+ },
+ "S1": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "29b501d0207f"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "29b501d0207f"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "29b501d0207f"
+   },
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Tau-Ken Logistics JSC",
+    "source_doc": "7a6e8d728a7f"
+   },
+   {
+    "name": "Запись 1. Контрагент",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Запись 1. Контрагент «Altyn Capital L.L.P.» классифицирован как АФФИЛИРОВАННОЕ ЛИЦО",
+    "source_doc": "7a6e8d728a7f"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "7a6e8d728a7f"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "7a6e8d728a7f"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Примечание 8 — Переклассификации для целей соблюдения ковенантов",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Примечание 8 — Переклассификации для целей соблюдения ковенантов",
+    "amount": null,
+    "source_doc": "29b501d0207f"
+   },
+   {
+    "txn_id_or_description": "($295,643.24), переклассифицирована для целей соблюдения ковенантов как Капитальные",
+    "from_category": null,
+    "to_category": null,
+    "reason": "($295,643.24), переклассифицирована для целей соблюдения ковенантов как Капитальные",
+    "amount": 295643.24,
+    "source_doc": "ff6e12184434"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": "TXN-S1-0015",
+    "description_hint": "TXN-S1-0015",
+    "amount": 2025.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "29b501d0207f"
+   },
+   {
+    "txn_id": "TXN-S1-00",
+    "description_hint": "TXN-S1-00",
+    "amount": 15.0,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "ff6e12184434"
+   }
+  ]
+ },
+ "B2": {
+  "ebitda": [
+   {
+    "value": 984918.94,
+    "currency": "USD",
+    "period": null,
+    "as_of_doc_note": "Примечание 8 — Корректировки EBITDA / Устранение последствий наводнения на «Caspian Emergency Works LLP» $984,918.94",
+    "source_doc": "44d238ccf3fc"
+   }
+  ],
+  "related_parties": [
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "44d238ccf3fc"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "44d238ccf3fc"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "44d238ccf3fc"
+   },
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Mangystau Industrial JSC",
+    "source_doc": "64f1c039f67f"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "64f1c039f67f"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "64f1c039f67f"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "64f1c039f67f"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "F1": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "a9585a28b9fb"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "a9585a28b9fb"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "a9585a28b9fb"
+   },
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Pavlodar Chemical Combine JSC",
+    "source_doc": "ab47529594e6"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "ab47529594e6"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "ab47529594e6"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "ab47529594e6"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Переклассификаций за ковенантный период не требовалось.",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Переклассификаций за ковенантный период не требовалось.",
+    "amount": null,
+    "source_doc": "a9585a28b9fb"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "G2": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Semey Assets JSC",
+    "source_doc": "540985b9d514"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "540985b9d514"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "540985b9d514"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "540985b9d514"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "883feced2a55"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "883feced2a55"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "883feced2a55"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Переклассификаций за ковенантный период не требовалось.",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Переклассификаций за ковенантный период не требовалось.",
+    "amount": null,
+    "source_doc": "883feced2a55"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "F2": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Almaty Retail Group JSC",
+    "source_doc": "809df5e7e6fa"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "809df5e7e6fa"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "809df5e7e6fa"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "809df5e7e6fa"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "d0f6abe5ac61"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "d0f6abe5ac61"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "d0f6abe5ac61"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "from_category": null,
+    "to_category": null,
+    "reason": "первоначально учтённая как Консультационные услуги, переклассифицирована для целей",
+    "amount": null,
+    "source_doc": "a9f79b7c201a"
+   },
+   {
+    "txn_id_or_description": "Примечание 8 — Переклассификации для целей соблюдения ковенантов",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Примечание 8 — Переклассификации для целей соблюдения ковенантов",
+    "amount": null,
+    "source_doc": "d0f6abe5ac61"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": [
+   {
+    "txn_id": null,
+    "description_hint": "(4.1) Сумма в размере $146,448.46, выплаченная контрагенту Tengri Brand Studio,",
+    "amount": 4.1,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "a9f79b7c201a"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "(8.1) Сумма в размере $146,448.46, выплаченная контрагенту Tengri Brand Studio, была отобрана",
+    "amount": 8.1,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "d0f6abe5ac61"
+   }
+  ]
+ },
+ "J5": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Altyn Copper Concentrator JSC",
+    "source_doc": "0d8e3d46bfc3"
+   },
+   {
+    "name": "Связанные стороны среди контрагентов не выявлены.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Связанные стороны среди контрагентов не выявлены.",
+    "source_doc": "0d8e3d46bfc3"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "0d8e3d46bfc3"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "0d8e3d46bfc3"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "b39fd7845d8d"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "b39fd7845d8d"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "b39fd7845d8d"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Переклассификаций за ковенантный период не требовалось.",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Переклассификаций за ковенантный период не требовалось.",
+    "amount": null,
+    "source_doc": "b39fd7845d8d"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "G3": {
+  "ebitda": [],
+  "related_parties": [
+   {
+    "name": "Проверка связанных сторон",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Проверка связанных сторон · Taraz Trade Finance JSC",
+    "source_doc": "aa0dd5d2c543"
+   },
+   {
+    "name": "Договора.",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанными сторонами для целей Договора.",
+    "source_doc": "aa0dd5d2c543"
+   },
+   {
+    "name": "Совпадений",
+    "account_id_or_counterparty_ref": null,
+    "basis": "также по перечню организаций и лиц, связанных с финансированием терроризма. Совпадений",
+    "source_doc": "aa0dd5d2c543"
+   },
+   {
+    "name": "Использование счетов для операций",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Использование счетов для операций, не связанных с заявленной деятельностью, клиентом не",
+    "source_doc": "aa0dd5d2c543"
+   },
+   {
+    "name": "Примечание 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Примечание 6 — Операции со связанными сторонами",
+    "source_doc": "c1d24a63d9bc"
+   },
+   {
+    "name": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанны",
+    "account_id_or_counterparty_ref": null,
+    "basis": "В ходе обычной хозяйственной деятельности Общество совершает операции со связанными",
+    "source_doc": "c1d24a63d9bc"
+   },
+   {
+    "name": "Такие операции совершаются на условиях",
+    "account_id_or_counterparty_ref": null,
+    "basis": "связанных сторонах». Такие операции совершаются на условиях, которые руководство считает",
+    "source_doc": "c1d24a63d9bc"
+   }
+  ],
+  "reclassifications": [],
+  "fx_rates": [],
+  "waivers_or_consents": [],
+  "amount_corrections": []
+ },
+ "J4": {
+  "ebitda": [
+   {
+    "value": 5.2,
+    "currency": "USD",
+    "period": null,
+    "as_of_doc_note": "Section 5.2 Maximum Net Debt Leverage. The Borrower, Altai Metals Holding B.V., shall / Debt divided by EBITDA, where Net Debt means the aggregate principal amount of",
+    "source_doc": "9430869f75d9"
+   },
+   {
+    "value": 5.2,
+    "currency": "USD",
+    "period": null,
+    "as_of_doc_note": "Section 5.2 Maximum Net Debt Leverage. The Borrower, Altai Metals Holding B.V., shall / Debt divided by EBITDA, where Net Debt means the aggregate principal amount of",
+    "source_doc": "a8599436a3ad"
+   }
+  ],
+  "related_parties": [
+   {
+    "name": "Note 6",
+    "account_id_or_counterparty_ref": null,
+    "basis": "Note 6 — Related Party Transactions",
+    "source_doc": "be39db5ec0b3"
+   },
+   {
+    "name": "IAS 24",
+    "account_id_or_counterparty_ref": null,
+    "basis": "with IAS 24, Related Party Disclosures. Such transactions are conducted on terms that the directors",
+    "source_doc": "be39db5ec0b3"
+   }
+  ],
+  "reclassifications": [
+   {
+    "txn_id_or_description": "Comparative information has been reclassified where necessary to conform with the presentation",
+    "from_category": null,
+    "to_category": null,
+    "reason": "Comparative information has been reclassified where necessary to conform with the presentation",
+    "amount": null,
+    "source_doc": "be39db5ec0b3"
+   },
+   {
+    "txn_id_or_description": "adopted in the current year, and such reclassification does not affect previously reported results or",
+    "from_category": null,
+    "to_category": null,
+    "reason": "adopted in the current year, and such reclassification does not affect previously reported results or",
+    "amount": null,
+    "source_doc": "be39db5ec0b3"
+   },
+   {
+    "txn_id_or_description": "No reclassifications were required for the covenant period.",
+    "from_category": null,
+    "to_category": null,
+    "reason": "No reclassifications were required for the covenant period.",
+    "amount": null,
+    "source_doc": "be39db5ec0b3"
+   }
+  ],
+  "fx_rates": [],
+  "waivers_or_consents": [
+   {
+    "covenant_item_hint": null,
+    "description": "Failure or delay in exercising a right is not a waiver of it.",
+    "counterparty_or_txn_ref": null,
+    "source_doc": "9430869f75d9"
+   },
+   {
+    "covenant_item_hint": null,
+    "description": "A waiver is effective only if given in writing and only in respect of the circumstances for",
+    "counterparty_or_txn_ref": null,
+    "source_doc": "9430869f75d9"
+   },
+   {
+    "covenant_item_hint": null,
+    "description": "which it is given. Delay in exercising a right, or partial exercise of it, is not a waiver and does",
+    "counterparty_or_txn_ref": null,
+    "source_doc": "9430869f75d9"
+   },
+   {
+    "covenant_item_hint": null,
+    "description": "Failure or delay in exercising a right is not a waiver of it.",
+    "counterparty_or_txn_ref": null,
+    "source_doc": "a8599436a3ad"
+   },
+   {
+    "covenant_item_hint": null,
+    "description": "A waiver is effective only if given in writing and only in respect of the circumstances for",
+    "counterparty_or_txn_ref": null,
+    "source_doc": "a8599436a3ad"
+   },
+   {
+    "covenant_item_hint": null,
+    "description": "which it is given. Delay in exercising a right, or partial exercise of it, is not a waiver and does",
+    "counterparty_or_txn_ref": null,
+    "source_doc": "a8599436a3ad"
+   }
+  ],
+  "amount_corrections": [
+   {
+    "txn_id": null,
+    "description_hint": "Any amount not paid when due bears interest at a rate exceeding the applicable rate by 4.75%",
+    "amount": 4.75,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "9430869f75d9"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "prepayment shall be in a minimum amount of $4,400,000.00 and in integral multiples of that",
+    "amount": 4400000.0,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "9430869f75d9"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "payment of 1.50% of the amount prepaid. No compensation is payable where the prepayment",
+    "amount": 1.5,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "9430869f75d9"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "30 days provide additional security or prepay principal in the amount required to restore the",
+    "amount": 30.0,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "9430869f75d9"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "It is also an event of default if enforcement is levied for an amount exceeding $600,000.00",
+    "amount": 600000.0,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "9430869f75d9"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "Any amount not paid when due bears interest at a rate exceeding the applicable rate by 4.75%",
+    "amount": 4.75,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "a8599436a3ad"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "prepayment shall be in a minimum amount of $4,400,000.00 and in integral multiples of that",
+    "amount": 4400000.0,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "a8599436a3ad"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "payment of 1.50% of the amount prepaid. No compensation is payable where the prepayment",
+    "amount": 1.5,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "a8599436a3ad"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "30 days provide additional security or prepay principal in the amount required to restore the",
+    "amount": 30.0,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "a8599436a3ad"
+   },
+   {
+    "txn_id": null,
+    "description_hint": "It is also an event of default if enforcement is levied for an amount exceeding $600,000.00",
+    "amount": 600000.0,
+    "currency": "USD",
+    "reason": "amount correction detected in supporting text",
+    "source_doc": "a8599436a3ad"
+   },
+   {
+    "txn_id": "TXN-J4-0074",
+    "description_hint": "TXN-J4-0074",
+    "amount": 822266.56,
+    "currency": "USD",
+    "reason": "amount correction from supporting document",
+    "source_doc": "aaba04bbc79c"
    }
   ]
  }

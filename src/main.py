@@ -51,6 +51,7 @@ from ledger import load_ledger
 from link_documents import link_documents
 from covenant_extract import extract_all as extract_covenants_all
 from fact_extract import extract_all as extract_facts_all
+from llm_client import _get_llm_provider, _get_llm_model
 from resolve import resolve_covenant
 from schemas import SubmissionModel
 
@@ -66,7 +67,12 @@ def main():
     ap.add_argument("--out", default="submission.json")
     ap.add_argument("--team", required=True)
     ap.add_argument("--email", required=True)
-    ap.add_argument("--model", default="deterministic-python")
+    ap.add_argument("--model", default=None,
+                    help="Model label recorded in submission. Default is deterministic-python when LLM is off, otherwise gpt-4.")
+    ap.add_argument("--llm-mode", choices=("off", "selective", "on"), default="off",
+                    help="Enable LLM usage: 'off' disables LLM, 'selective' uses LLM only for missing facts, 'on' allows all LLM calls with deterministic fallback on failure.")
+    ap.add_argument("--llm-provider", choices=("auto", "groq", "openai"), default="auto",
+                    help="Select the LLM provider. 'auto' prefers Groq if GROQ_API_KEY is present, otherwise OpenAI.")
     ap.add_argument("--extract-workers", type=int, default=4)
     ap.add_argument("--classify-workers", type=int, default=4)
     ap.add_argument("--covenant-workers", type=int, default=6)
@@ -77,7 +83,25 @@ def main():
 
     os.makedirs(args.cache_dir, exist_ok=True)
 
-    log.info("analysis mode=deterministic model=%s", args.model)
+    # Configure LLM usage mode for selective API calls
+    os.environ.pop("USE_LLM", None)
+    if args.llm_mode and args.llm_mode != "off":
+        os.environ["USE_LLM"] = args.llm_mode
+
+    # Configure provider selection only when LLM is enabled
+    provider = None
+    provider_model = "deterministic-python"
+    if args.llm_mode and args.llm_mode != "off":
+        if args.llm_provider != "auto":
+            os.environ["LLM_PROVIDER"] = args.llm_provider
+        elif os.environ.get("GROQ_API_KEY"):
+            os.environ["LLM_PROVIDER"] = "groq"
+        provider = _get_llm_provider()
+        provider_model = _get_llm_model(provider)
+    final_model = args.model or provider_model
+    log.info("analysis mode=deterministic provider=%s model=%s llm_mode=%s", provider, final_model, args.llm_mode)
+
+    log.info("=== Step 1/6: extracting text from PDFs ===")
 
     log.info("=== Step 1/6: extracting text from PDFs ===")
     extracted = extract_all(args.documents, os.path.join(args.cache_dir, "extracted.json"), max_workers=args.extract_workers)
@@ -99,6 +123,13 @@ def main():
     facts = extract_facts_all(
         linked, classified, extracted, os.path.join(args.cache_dir, "facts.json"),
         max_workers=args.fact_workers)
+
+    # Apply amount corrections discovered in supporting documents to the ledger
+    # (fills blank `_amount` entries so resolve.py can reason about counterfactuals).
+    for sid, fdict in facts.items():
+        corrections = fdict.get("amount_corrections") if fdict else None
+        if corrections:
+            ledger.apply_amount_corrections(corrections)
 
     log.info("=== Step 6/6: resolving each covenant cell ===")
     with open(args.template, "r", encoding="utf-8") as f:
@@ -146,7 +177,7 @@ def main():
     submission = {
         "team": args.team,
         "contact_email": args.email,
-        "model": args.model,
+        "model": final_model,
         "answers": answers,
     }
 

@@ -38,6 +38,9 @@ import json
 import os
 import re
 import logging
+from typing import Any
+
+from llm_client import call_json
 
 log = logging.getLogger("covenant_extract")
 
@@ -45,8 +48,13 @@ COVENANT_RE = re.compile(
     r"((?:Пункт|Статья|Clause|Section)\s*6\.\d+|\b6\.\d+\b)\D{0,30}([\s\S]{0,700}?)(?=(?:Пункт\s*6\.\d+|\b6\.\d+\b|Статья\s*7|Пункт\s*7\.|Статья\s*7|Clause\s*7|Section\s*7|$))",
     re.I,
 )
-# Accept thresholds with optional operator and optional percent or trailing OCR noise (e.g. '0.04x')
-THRESHOLD_RE = re.compile(r"(?:(<=|>=|<|>)\s*)?([0-9]+[\d\s,\.]*\d)\s*%?\s*[xх]*", re.I)
+
+# More precise threshold matching: only accept explicit currency ($/USD/EUR/KZT), percent
+# or multiplier ('x' or 'х') not bare years or date-like numbers.
+THRESHOLD_PERCENT_RE = re.compile(r"(?:(<=|>=|<|>)\s*)?([0-9]+(?:[\.,][0-9]+)?)\s*%", re.I)
+THRESHOLD_MULTIPLIER_RE = re.compile(r"(?:(<=|>=|<|>)\s*)?([0-9]+(?:[\.,][0-9]+)?)\s*[xх]", re.I)
+THRESHOLD_CURRENCY_RE = re.compile(r"(?:(<=|>=|<|>)\s*)?(?:\$|USD|EUR|KZT)\s*([0-9]{1,3}(?:[,\s][0-9]{3})*(?:\.[0-9]+)?)", re.I)
+
 PERIOD_RE = re.compile(r"(\d{4}-\d{2}-\d{2}|\d{2}\.\d{2}\.\d{4}|\d{2}/\d{2}/\d{4})")
 
 
@@ -67,19 +75,40 @@ def _extract_article_6(text: str) -> str:
 
 
 def _parse_threshold(line: str) -> tuple[str, float] | tuple[None, float]:
-    match = THRESHOLD_RE.search(line)
-    if match:
-        comp = match.group(1)
-        raw = match.group(2)
-        s = raw.replace(' ', '').replace(',', '.')
+    # 1) percent like '4%'
+    m = THRESHOLD_PERCENT_RE.search(line)
+    if m:
+        comp = m.group(1)
+        raw = m.group(2).replace(',', '.')
         try:
-            val = float(s)
+            val = float(raw) / 100.0
         except Exception:
             return comp, 0.0
-        # If the original line contains a percent sign, normalize to ratio
-        if '%' in line:
-            val = val / 100.0
         return comp, val
+
+    # 2) multiplier like '2.00x' or '1.5х'
+    m = THRESHOLD_MULTIPLIER_RE.search(line)
+    if m:
+        comp = m.group(1)
+        raw = m.group(2).replace(',', '.')
+        try:
+            val = float(raw)
+        except Exception:
+            return comp, 0.0
+        return comp, val
+
+    # 3) explicit currency amount with symbol or currency code
+    m = THRESHOLD_CURRENCY_RE.search(line)
+    if m:
+        comp = m.group(1)
+        raw = m.group(2).replace(',', '')
+        try:
+            val = float(raw)
+        except Exception:
+            return comp, 0.0
+        return comp, val
+
+    # no explicit threshold found (avoid accidentally matching years/dates)
     return None, 0.0
 
 
@@ -266,4 +295,47 @@ def extract_all(linked_docs: dict, classified: dict, extracted: dict, cache_path
         with open(cache_path, "w", encoding="utf-8") as f:
             json.dump(cache, f, ensure_ascii=False, indent=1)
 
+    # If still missing specs for some scenarios and LLM fallback is allowed,
+    # call the LLM selectively to attempt structured extraction from the
+    # linked document text. This avoids blanket API use but helps in hard cases.
+    use_llm = os.environ.get("USE_LLM", "off")
+    if use_llm in ("selective", "on"):
+        for sid, docs in todo.items():
+            if cache.get(sid):
+                continue
+            # Choose first non-superseded doc as source
+            src_doc = None
+            for doc_id, rec in docs.items():
+                if not rec.get("is_superseded"):
+                    src_doc = doc_id
+                    break
+            if not src_doc:
+                continue
+            text = extracted.get(src_doc, {}).get("text", "")
+            if not text:
+                continue
+            try:
+                resp = call_json(
+                    system=("You are a parsing assistant. Return a JSON array of covenant specs "
+                            "found in the provided loan agreement text. Each spec must be an object"
+                            " with keys: item, metric, comparison, threshold, unit, period_start, "
+                            "period_end, computation, requires_ebitda, requires_related_party_list, "
+                            "requires_reclassification_facts, requires_fx_conversion, exception_clause."),
+                    user=(f"Document text:\n\n{text[:20000]}\n\nReturn only JSON array."),
+                    max_tokens=2000,
+                )
+                if isinstance(resp, list):
+                    specs = resp
+                    for s in specs:
+                        s.setdefault("_source_doc", src_doc)
+                    cache[sid] = specs
+                    changed = True
+                    log.info("Scenario %s: obtained %d covenant specs via LLM fallback", sid, len(specs))
+            except Exception as e:
+                log.warning("LLM fallback failed for covenants %s: %s. Continuing with deterministic covenant extraction.", sid, e)
+
+        if changed:
+            os.makedirs(os.path.dirname(cache_path), exist_ok=True)
+            with open(cache_path, "w", encoding="utf-8") as f:
+                json.dump(cache, f, ensure_ascii=False, indent=1)
     return cache

@@ -110,6 +110,43 @@ class Ledger:
             lines.append(f"  {sid}: {len(rows)} txns")
         return "\n".join(lines)
 
+    def apply_amount_corrections(self, corrections: list[dict]) -> int:
+        """Apply a list of amount corrections to ledger rows.
+
+        Corrections are dicts with keys: txn_id (optional), description_hint (optional),
+        amount, currency, reason. We only fill rows with blank `_amount` so we don't
+        overwrite ledger values recorded in the CSV.
+        Returns the number of rows updated.
+        """
+        if not corrections:
+            return 0
+        updated = 0
+        for corr in corrections:
+            txn = corr.get("txn_id")
+            amt = corr.get("amount")
+            if amt is None:
+                continue
+            if txn and txn in self.txn_by_id:
+                row = self.txn_by_id[txn]
+                if row.get("_amount") is None:
+                    row["_amount"] = float(amt)
+                    updated += 1
+                    continue
+            # fallback: try to match by description hint
+            hint = corr.get("description_hint")
+            if hint:
+                hint_l = hint.lower()
+                for row in self.rows:
+                    if row.get("_amount") is None:
+                        desc = (row.get("description") or "").lower()
+                        if hint_l in desc:
+                            row["_amount"] = float(amt)
+                            updated += 1
+                            break
+        if updated:
+            log.info("Applied %d amount correction(s) to the ledger.", updated)
+        return updated
+
 
 def load_ledger(path: str) -> Ledger:
     with open(path, newline="", encoding="utf-8") as f:

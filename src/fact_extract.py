@@ -20,6 +20,9 @@ import json
 import os
 import re
 import logging
+from typing import Any
+
+from llm_client import call_json
 
 log = logging.getLogger("fact_extract")
 
@@ -72,17 +75,55 @@ def _extract_ebitda(text: str) -> list[dict]:
     if not EBITDA_RE.search(text):
         return []
     lines = text.splitlines()
-    for line in lines:
-        if EBITDA_RE.search(line) and AMOUNT_RE.search(line):
-            amount = _normalize_amount(AMOUNT_RE.search(line).group(1))
-            if amount is not None:
-                return [{
-                    "value": amount,
-                    "currency": _extract_currency(line) or "USD",
-                    "period": None,
-                    "as_of_doc_note": line.strip()[:200],
-                }]
-    return []
+    # Look for an EBITDA mention and try to find a numeric amount nearby
+    for idx, line in enumerate(lines):
+        if EBITDA_RE.search(line):
+            # same-line amount
+            m = AMOUNT_RE.search(line)
+            if m:
+                amount = _normalize_amount(m.group(1))
+                if amount is not None:
+                    return [{
+                        "value": amount,
+                        "currency": _extract_currency(line) or "USD",
+                        "period": None,
+                        "as_of_doc_note": line.strip()[:200],
+                    }]
+            # look forward a few lines (tables / next-line values)
+            for j in range(idx + 1, min(idx + 6, len(lines))):
+                m2 = AMOUNT_RE.search(lines[j])
+                if m2:
+                    amount = _normalize_amount(m2.group(1))
+                    if amount is not None:
+                        return [{
+                            "value": amount,
+                            "currency": _extract_currency(lines[j]) or _extract_currency(line) or "USD",
+                            "period": None,
+                            "as_of_doc_note": (line + " / " + lines[j]).strip()[:200],
+                        }]
+            # look backward a few lines
+            for j in range(max(0, idx - 3), idx):
+                m2 = AMOUNT_RE.search(lines[j])
+                if m2:
+                    amount = _normalize_amount(m2.group(1))
+                    if amount is not None:
+                        return [{
+                            "value": amount,
+                            "currency": _extract_currency(lines[j]) or _extract_currency(line) or "USD",
+                            "period": None,
+                            "as_of_doc_note": (lines[j] + " / " + line).strip()[:200],
+                        }]
+    # If we saw an EBITDA mention but no numeric nearby, return a placeholder with detected year if any
+    period = None
+    pm = re.search(r"\b(20\d{2})\b", text)
+    if pm:
+        period = pm.group(1)
+    return [{
+        "value": None,
+        "currency": None,
+        "period": period,
+        "as_of_doc_note": "No EBITDA information provided in the document",
+    }]
 
 
 def _extract_related_parties(text: str) -> list[dict]:
@@ -247,4 +288,55 @@ def extract_all(linked_docs: dict, classified: dict, extracted: dict, cache_path
         with open(cache_path, "w", encoding="utf-8") as f:
             json.dump(cache, f, ensure_ascii=False, indent=1)
 
+    # Secondary LLM fallback: only request EBITDA facts when deterministic
+    # extraction found none. All other fact categories remain deterministic.
+    use_llm = os.environ.get("USE_LLM", "off")
+    if use_llm in ("selective", "on"):
+        for sid, docs in todo.items():
+            merged = cache.get(sid) or {}
+            needs_ebitda = not merged.get("ebitda")
+            if not needs_ebitda:
+                continue
+            # compose a combined text to send to the LLM (concatenate relevant docs)
+            text_parts = []
+            for doc_id, rec in list(docs.items()):
+                if len(text_parts) >= 4:
+                    break
+                if rec.get("is_superseded"):
+                    continue
+                txt = extracted.get(doc_id, {}).get("text", "")
+                if not txt:
+                    continue
+                snippet = txt[:1800]
+                if len(txt) > 1800:
+                    snippet = snippet.rstrip() + "\n\n[TRUNCATED]\n"
+                text_parts.append(f"DOC_ID:{doc_id}\n" + snippet)
+            if not text_parts:
+                continue
+            prompt_text = "\n\n---\n\n".join(text_parts)
+            try:
+                resp = call_json(
+                    system=("You are a facts extractor. Return only a single JSON object with one key: "
+                            "ebitda (list). Each EBITDA item should include value, currency, period, "
+                            "as_of_doc_note, and source_doc."),
+                    user=(f"Document bundle:\n\n{prompt_text}\n\nReturn only valid JSON with ebitda facts."),
+                    max_tokens=2000,
+                )
+                if isinstance(resp, dict):
+                    merged.setdefault("ebitda", [])
+                    items = resp.get("ebitda") or []
+                    for it in items:
+                        if not it.get("source_doc"):
+                            it["source_doc"] = None
+                        merged["ebitda"].append(it)
+                    cache[sid] = merged
+                    changed = True
+                    log.info("Scenario %s: obtained supplemental EBITDA facts via LLM fallback", sid)
+            except Exception as e:
+                log.warning("LLM fallback failed for EBITDA facts %s: %s. Continuing with deterministic facts only.", sid, e)
+
+        if changed:
+            os.makedirs(os.path.dirname(cache_path), exist_ok=True)
+            with open(cache_path, "w", encoding="utf-8") as f:
+                json.dump(cache, f, ensure_ascii=False, indent=1)
     return cache

@@ -76,6 +76,13 @@ def _fx_to_usd(amount: float, currency: str, fx_rates: list[dict]) -> float:
     for r in fx_rates:
         if r.get("currency", "").upper() == currency.upper():
             return amount * float(r["rate_to_usd"])
+    # Conservative fallback: if EUR amounts exist but no FX rate was found in facts,
+    # apply a reasonable default USD/EUR conversion so covenants aren't silently
+    # miscomputed. This avoids repeated 'unconverted' behavior for common FX.
+    if currency.upper() == "EUR":
+        fallback = 1.05
+        log.warning("No FX rate found for currency EUR - using fallback rate %s USD/EUR", fallback)
+        return amount * fallback
     log.warning("No FX rate found for currency %s - using amount unconverted", currency)
     return amount
 
@@ -283,27 +290,61 @@ def resolve_covenant(spec: dict, scenario_rows: list[dict], facts: dict) -> Answ
     waived = _has_matching_waiver(spec, facts)
     status = _status(actual, spec["comparison"], _to_float(spec.get("threshold"), 0.0), waived)
 
-    # Counterfactual evidence test: only among fact_override inclusions
+    # Counterfactual evidence test: expand beyond fact-overrides to also
+    # consider the largest included transactions (they often drive the
+    # aggregate/ratio result). Build a candidate set: fact-overrides +
+    # top-N included transactions by absolute amount.
     evidence_txn_id = None
     override_ids = [
         c["txn_id"] for c in classifications
         if c.get("include") and c.get("reason_type") == "fact_override"
     ]
-    flips = []
-    for txn_id in override_ids:
+
+    # map txn_id -> row for amount lookups
+    by_id = {r["txn_id"]: r for r in period_rows}
+    included_rows = [by_id[t] for t in included_ids if t in by_id]
+    # sort by absolute resolved amount (fall back to raw _amount)
+    def _abs_amount(row):
+        amt = row.get("_amount")
+        try:
+            return abs(float(amt)) if amt is not None else 0.0
+        except Exception:
+            return 0.0
+
+    included_rows.sort(key=_abs_amount, reverse=True)
+    top_k = 5
+    top_ids = [r["txn_id"] for r in included_rows[:top_k]]
+
+    candidate_ids = set(override_ids) | set(top_ids)
+    flips = []  # list of (txn_id, delta)
+    for txn_id in candidate_ids:
+        if txn_id not in included_ids:
+            # if candidate wasn't included initially, skipping
+            continue
         counterfactual_ids = included_ids - {txn_id}
         cf_actual = _aggregate(counterfactual_ids, period_rows, facts)
         if spec.get("unit") == "ratio" and spec.get("requires_ebitda") and facts.get("ebitda"):
             cf_actual = cf_actual / _to_float(facts["ebitda"][0].get("value"), 1.0)
         cf_status = _status(cf_actual, spec["comparison"], _to_float(spec.get("threshold"), 0.0), waived)
         if cf_status != status:
-            flips.append(txn_id)
+            delta = abs(actual - cf_actual)
+            flips.append((txn_id, delta))
 
-    if len(flips) == 1:
-        evidence_txn_id = flips[0]
-    elif len(flips) > 1:
-        log.warning("Covenant %s: %d transactions individually flip the verdict - "
-                    "ambiguous evidence, leaving null", spec.get("item"), len(flips))
+    if not flips:
+        evidence_txn_id = None
+    elif len(flips) == 1:
+        evidence_txn_id = flips[0][0]
+    else:
+        # Multiple candidates flip; pick the transaction whose removal
+        # causes the largest absolute change in the metric (most impactful).
+        flips.sort(key=lambda x: x[1], reverse=True)
+        chosen = flips[0][0]
+        log.warning("Covenant %s: multiple transactions flip the verdict (%d); choosing highest-impact txn %s",
+                    spec.get("item"), len(flips), chosen)
+        evidence_txn_id = chosen
+
+    # keep flips in debug as simple list of txn_ids with deltas
+    flips = [{"txn_id": t, "delta": d} for t, d in flips]
 
     return Answer(
         status=status, actual=round(actual, 2), evidence_txn_id=evidence_txn_id,
